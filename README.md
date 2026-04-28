@@ -1,80 +1,109 @@
-1. **# Chocolate Wrapper Problem**
+# Java Programs Collection
 
-## Problem
+---
+
+## 1. Chocolate Wrapper Problem
+
+### Problem
 Rohit has N rupees. 1 chocolate costs 1 rupee.  
 Shop gives 1 free chocolate for every 3 wrappers.
 
-## Input
+### Input
 15
 
-## Output
+### Output
 22
 
-## Logic
+### Logic
 First buy chocolates using money.  
 Then use wrappers to get free chocolates.  
 Repeat until wrappers are less than 3.
 
-## Language
+### Language
 Java
 
-2**. # Chickens and Rabbits Problem** 
+---
 
-## Problem
+## 2. Chickens and Rabbits Problem
+
+### Problem
 A farm has chickens and rabbits.  
 Total number of heads and legs are given.  
 Find how many chickens and rabbits are there.
 
----
-
-## Input
+### Input
 Heads = 15  
 Legs = 40  
 
----
-
-## Output
+### Output
 Chickens: 10  
 Rabbits: 5  
 
----
-
-## Logic
+### Logic
 - Chicken has 2 legs  
 - Rabbit has 4 legs  
 
-Formula used:
+Formula used:  
 rabbits = (legs - 2 * heads) / 2  
 chickens = heads - rabbits  
 
----
-
-## Validation
+### Validation
 Only one check is used:  
 - If legs is odd → Invalid Input  
 
----
+### Example
 
-## Example
-
-### Input
+Input:  
 15 40  
 
-### Output
+Output:  
 Chickens: 10  
 Rabbits: 5  
 
----
+Invalid Case:  
 
-### Invalid Case
-
-### Input
+Input:  
 15 55  
 
-### Output
+Output:  
 Invalid Input  
+
+### Language
+Java
 
 ---
 
-## Language
+## 3. Palindrome Number Check
+
+### Problem
+Check whether a given number is a palindrome or not.
+
+### Input
+121
+
+### Output
+Palindrome
+
+### Logic
+- Take the number  
+- Reverse the number using loop  
+- Compare original and reversed number  
+- If both are same → Palindrome  
+- Else → Not Palindrome  
+
+### Example
+
+Input:  
+121  
+
+Output:  
+Palindrome  
+
+Input:  
+123  
+
+Output:  
+Not Palindrome  
+
+### Language
 Java
